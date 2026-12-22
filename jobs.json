@@ -1,46 +1,10 @@
 {
- "searched": "2026-12-22T22:12:39+00:00",
+ "searched": "2026-12-22T22:58:11+00:00",
  "days": 14,
  "problems": [
   {
-   "name": "The Cigna Group",
-   "why": "the site answered with error 429"
-  },
-  {
-   "name": "Centene",
-   "why": "the site answered with error 429"
-  },
-  {
-   "name": "Humana",
-   "why": "the site answered with error 429"
-  },
-  {
    "name": "McKesson",
-   "why": "the site answered with error 429"
-  },
-  {
-   "name": "Cencora",
-   "why": "the site answered with error 429"
-  },
-  {
-   "name": "Cardinal Health",
-   "why": "the site answered with error 429"
-  },
-  {
-   "name": "Labcorp",
-   "why": "the site answered with error 429"
-  },
-  {
-   "name": "Abbott",
-   "why": "the site answered with error 429"
-  },
-  {
-   "name": "Devoted Health",
-   "why": "the site answered with error 429"
-  },
-  {
-   "name": "Zenith American Solutions",
-   "why": "the site answered with error 429"
+   "why": "the search ran out of time"
   }
  ],
  "extra": [
@@ -57,6 +21,7 @@
    "via": "Company careers site",
    "fortune": true,
    "req": "R1106458",
+   "closes": "2026-12-31",
    "pay_low": 17.0,
    "pay_high": 34.15,
    "notes": [
@@ -66,27 +31,6 @@
    "only": [],
    "listed": [],
    "match": true,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "cvs|benefitsverificationspecialist|R1095762": {
-   "title": "Benefits Verification Specialist",
-   "company": "CVS Health / Aetna",
-   "place": "Work At Home-Georgia",
-   "posted": "2026-12-15",
-   "link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Georgia/Benefits-Verification-Specialist_R1095762",
-   "source": "CVS Health / Aetna",
-   "via": "Company careers site",
-   "fortune": true,
-   "req": "R1095762",
-   "pay_low": 17.0,
-   "pay_high": 31.3,
-   "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [
-    "GA"
-   ],
-   "match": false,
    "found": "2026-12-22T22:12:39+00:00"
   },
   "elevance|patientsafetydrgclinicalvalidationauditor|JR215767": {
@@ -99,14 +43,23 @@
    "via": "Company careers site",
    "fortune": true,
    "req": "JR215767",
+   "closes": "2027-01-21",
    "pay_low": 41.62,
    "pay_high": 62.42,
    "notes": [
-    "Ad mentions a coding certification",
-    "Ad mentions 10+ years of related experience"
+    "Ad mentions 10+ years of related experience",
+    "You must live within commuting distance of a listed office",
+    "Some in-person training"
    ],
    "out": [],
-   "only": [],
+   "only": [
+    "FL",
+    "IN",
+    "KY",
+    "MN",
+    "OH",
+    "TX"
+   ],
    "listed": [
     "FL",
     "IN",
@@ -128,11 +81,22 @@
    "via": "Company careers site",
    "fortune": true,
    "req": "JR210340",
+   "closes": "2026-12-28",
    "pay_low": 19.92,
    "pay_high": 24.9,
-   "notes": [],
+   "notes": [
+    "You must live within commuting distance of a listed office",
+    "Some in-person training"
+   ],
    "out": [],
-   "only": [],
+   "only": [
+    "FL",
+    "IN",
+    "NV",
+    "OH",
+    "TX",
+    "VA"
+   ],
    "listed": [
     "FL",
     "IN",
@@ -154,14 +118,21 @@
    "via": "Company careers site",
    "fortune": true,
    "req": "JR215531",
+   "closes": "2027-01-30",
    "pay_low": null,
    "pay_high": null,
    "notes": [
-    "Ad mentions a coding certification",
-    "Ad mentions 8+ years of related experience"
+    "Ad mentions 8+ years of related experience",
+    "You must live within commuting distance of a listed office",
+    "Some in-person training"
    ],
    "out": [],
-   "only": [],
+   "only": [
+    "FL",
+    "GA",
+    "OH",
+    "TX"
+   ],
    "listed": [
     "FL",
     "GA",
@@ -181,11 +152,23 @@
    "via": "Company careers site",
    "fortune": true,
    "req": "JR212987",
+   "closes": "2026-12-24",
    "pay_low": 27.38,
    "pay_high": 43.13,
-   "notes": [],
+   "notes": [
+    "You must live within commuting distance of a listed office",
+    "Some in-person training"
+   ],
    "out": [],
-   "only": [],
+   "only": [
+    "IN",
+    "MA",
+    "MD",
+    "ME",
+    "NY",
+    "PA",
+    "TX"
+   ],
    "listed": [
     "IN",
     "MA",
@@ -208,13 +191,18 @@
    "via": "Company careers site",
    "fortune": true,
    "req": "JR212562",
+   "closes": "2027-01-14",
    "pay_low": 14.69,
    "pay_high": 22.03,
    "notes": [
+    "You must live within commuting distance of a listed office",
+    "Some in-person training",
     "Pay range starts below $17/hr"
    ],
    "out": [],
-   "only": [],
+   "only": [
+    "VA"
+   ],
    "listed": [
     "VA"
    ],
@@ -231,13 +219,19 @@
    "via": "Company careers site",
    "fortune": true,
    "req": "JR208763",
+   "closes": "2026-12-31",
    "pay_low": 27.38,
    "pay_high": 47.23,
    "notes": [
-    "Ad mentions a coding certification"
+    "Ad mentions a coding certification",
+    "You must live within commuting distance of a listed office",
+    "Some in-person training"
    ],
    "out": [],
-   "only": [],
+   "only": [
+    "GA",
+    "VA"
+   ],
    "listed": [
     "GA",
     "VA"
@@ -255,11 +249,17 @@
    "via": "Company careers site",
    "fortune": true,
    "req": "JR212679",
+   "closes": "2027-01-14",
    "pay_low": 21.25,
    "pay_high": 22.25,
-   "notes": [],
+   "notes": [
+    "You must live within commuting distance of a listed office",
+    "Some in-person training"
+   ],
    "out": [],
-   "only": [],
+   "only": [
+    "NY"
+   ],
    "listed": [
     "NY"
    ],
@@ -276,11 +276,20 @@
    "via": "Company careers site",
    "fortune": true,
    "req": "JR207905",
+   "closes": "2027-01-11",
    "pay_low": null,
    "pay_high": null,
-   "notes": [],
+   "notes": [
+    "You must live within commuting distance of a listed office",
+    "Some in-person training"
+   ],
    "out": [],
-   "only": [],
+   "only": [
+    "DE",
+    "FL",
+    "MO",
+    "TX"
+   ],
    "listed": [
     "DE",
     "FL",
@@ -300,13 +309,36 @@
    "via": "Company careers site",
    "fortune": true,
    "req": "JR210841",
+   "closes": "2027-01-06",
    "pay_low": 30.36,
    "pay_high": 60.33,
    "notes": [
-    "Ad mentions 5+ years of related experience"
+    "You must live within commuting distance of a listed office",
+    "Some in-person training"
    ],
    "out": [],
-   "only": [],
+   "only": [
+    "DE",
+    "FL",
+    "GA",
+    "IN",
+    "KY",
+    "LA",
+    "MA",
+    "MD",
+    "ME",
+    "MO",
+    "NC",
+    "NH",
+    "NY",
+    "OH",
+    "PA",
+    "TN",
+    "TX",
+    "VA",
+    "WI",
+    "WV"
+   ],
    "listed": [
     "DE",
     "FL",
@@ -342,6 +374,7 @@
    "via": "Company careers site",
    "fortune": true,
    "req": "1678562",
+   "closes": "2026-12-22",
    "pay_low": 42.16,
    "pay_high": 75.87,
    "notes": [],
@@ -351,7 +384,7 @@
     "FL",
     "MO"
    ],
-   "match": true,
+   "match": false,
    "found": "2026-12-22T22:12:39+00:00"
   },
   "centene|codinganalysti|1674816": {
@@ -364,6 +397,7 @@
    "via": "Company careers site",
    "fortune": true,
    "req": "1674816",
+   "closes": "",
    "pay_low": 23.22,
    "pay_high": 39.61,
    "notes": [
@@ -387,6 +421,7 @@
    "via": "Company careers site",
    "fortune": true,
    "req": "1680643",
+   "closes": "2026-12-30",
    "pay_low": 27.02,
    "pay_high": 48.56,
    "notes": [
@@ -410,6 +445,7 @@
    "via": "Company careers site",
    "fortune": true,
    "req": "R-438566",
+   "closes": "2026-12-31",
    "pay_low": 34.18,
    "pay_high": 47.02,
    "notes": [
@@ -432,6 +468,7 @@
    "via": "Company careers site",
    "fortune": true,
    "req": "R-441042",
+   "closes": "2027-01-01",
    "pay_low": 34.18,
    "pay_high": 47.02,
    "notes": [
@@ -454,10 +491,10 @@
    "via": "Company careers site",
    "fortune": true,
    "req": "R-435686",
+   "closes": "2026-12-30",
    "pay_low": 31.25,
    "pay_high": 42.6,
    "notes": [
-    "Ad mentions a coding certification",
     "Location rule: Must reside in South Carolina Use your skills to make an impact Required Qualifications Bachelor's degree Strong clinical experience to include multipl"
    ],
    "out": [],
@@ -480,6 +517,7 @@
    "via": "Company careers site",
    "fortune": true,
    "req": "R-438228",
+   "closes": "2026-12-23",
    "pay_low": 34.18,
    "pay_high": 47.02,
    "notes": [],
@@ -499,6 +537,7 @@
    "via": "Company careers site",
    "fortune": true,
    "req": "20192262",
+   "closes": "",
    "pay_low": 20.02,
    "pay_high": 25.78,
    "notes": [],
@@ -518,6 +557,7 @@
    "via": "Company careers site",
    "fortune": true,
    "req": "20192252",
+   "closes": "",
    "pay_low": 20.02,
    "pay_high": 25.78,
    "notes": [],
@@ -541,14 +581,13 @@
    "pay_low": 14.76,
    "pay_high": 31.97,
    "notes": [
-    "Ad mentions a coding certification",
     "Pay range starts below $17/hr",
     "Ad mentions some phone or customer contact"
    ],
    "out": [],
    "only": [],
    "listed": [],
-   "match": false,
+   "match": true,
    "found": "2026-12-22T22:12:39+00:00"
   },
   "molina|senioranalystreimbursementmissouri|2040778": {
@@ -624,9 +663,7 @@
    "closes": "",
    "pay_low": 23.76,
    "pay_high": 51.49,
-   "notes": [
-    "Ad mentions a coding certification"
-   ],
+   "notes": [],
    "out": [],
    "only": [],
    "listed": [],
@@ -743,7 +780,7 @@
    "out": [],
    "only": [],
    "listed": [],
-   "match": true,
+   "match": false,
    "found": "2026-12-22T22:12:39+00:00"
   },
   "guidehouse|revenueintegritycodingbillingspecialist": {
@@ -880,7 +917,7 @@
    "out": [],
    "only": [],
    "listed": [],
-   "match": true,
+   "match": false,
    "found": "2026-12-22T22:12:39+00:00"
   },
   "allieduniversal|healthcarefraudmedicalrecordauditor": {
@@ -894,9 +931,7 @@
    "fortune": false,
    "pay_low": 38.46,
    "pay_high": 43.27,
-   "notes": [
-    "Ad mentions a coding certification"
-   ],
+   "notes": [],
    "out": [],
    "only": [],
    "listed": [],
@@ -1185,7 +1220,7 @@
    "out": [],
    "only": [],
    "listed": [],
-   "match": true,
+   "match": false,
    "found": "2026-12-22T22:12:39+00:00"
   },
   "nordicglobal|pbclaimshbclaimssenioranalyst": {
@@ -1895,10 +1930,7 @@
    "fortune": false,
    "pay_low": 33.03,
    "pay_high": 59.47,
-   "notes": [
-    "Ad mentions a nursing license",
-    "Ad mentions a coding certification"
-   ],
+   "notes": [],
    "out": [],
    "only": [],
    "listed": [],
@@ -1956,7 +1988,7 @@
    "out": [],
    "only": [],
    "listed": [],
-   "match": true,
+   "match": false,
    "found": "2026-12-22T22:12:39+00:00"
   },
   "exl|paymentintegritysubjectmatterexpertinpatientoutpatient": {
@@ -1974,7 +2006,7 @@
    "out": [],
    "only": [],
    "listed": [],
-   "match": true,
+   "match": false,
    "found": "2026-12-22T22:12:39+00:00"
   },
   "labcorp|billingcoordinatorihealthcarebillingspecialistremote": {
@@ -2238,6 +2270,235 @@
    "listed": [],
    "match": false,
    "found": "2026-12-22T22:12:39+00:00"
+  },
+  "cvs|medicalclaimanalyst|R1131961": {
+   "title": "Medical Claim Analyst",
+   "company": "CVS Health / Aetna",
+   "place": "VA - Work from home",
+   "posted": "2026-12-22",
+   "link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/VA---Work-from-home/Medical-Claim-Analyst_R1131961",
+   "source": "CVS Health / Aetna",
+   "via": "Company careers site",
+   "fortune": true,
+   "req": "R1131961",
+   "closes": "2026-12-22",
+   "pay_low": 18.5,
+   "pay_high": 38.82,
+   "notes": [
+    "Ad mentions some phone or customer contact"
+   ],
+   "out": [],
+   "only": [],
+   "listed": [
+    "VA"
+   ],
+   "match": true,
+   "found": "2026-12-22T22:58:11+00:00"
+  },
+  "cvs|medicalclaimanalyst|R1128304": {
+   "title": "Medical Claim Analyst",
+   "company": "CVS Health / Aetna",
+   "place": "ND - Work from home",
+   "posted": "2026-12-22",
+   "link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/ND---Work-from-home/Medical-Claim-Analyst_R1128304",
+   "source": "CVS Health / Aetna",
+   "via": "Company careers site",
+   "fortune": true,
+   "req": "R1128304",
+   "closes": "2026-12-22",
+   "pay_low": 18.5,
+   "pay_high": 35.29,
+   "notes": [],
+   "out": [],
+   "only": [],
+   "listed": [
+    "ND"
+   ],
+   "match": true,
+   "found": "2026-12-22T22:58:11+00:00"
+  },
+  "elevance|scaclaimsprocessori|JR206681": {
+   "title": "SCA Claims Processor I",
+   "company": "Elevance Health",
+   "place": "IN-INDIANAPOLIS, 220 VIRGINIA AVE; NY-EAST SYRACUSE, 5000 BRITTONFIELD PKWY, STE 100; TX-DENISON, 4616 HIGHWAY 75, STE 240; MD-BALTIMORE, 2245 ROLLING RUN DR, STE 9 and 2 more",
+   "posted": "2026-12-17",
+   "link": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/SCA-Claims-Processor-I_JR206681",
+   "source": "Elevance Health",
+   "via": "Company careers site",
+   "fortune": true,
+   "req": "JR206681",
+   "closes": "2026-12-24",
+   "pay_low": null,
+   "pay_high": null,
+   "notes": [
+    "You must live within commuting distance of a listed office",
+    "Some in-person training"
+   ],
+   "out": [],
+   "only": [
+    "IN",
+    "MA",
+    "MD",
+    "NY",
+    "PA",
+    "TX"
+   ],
+   "listed": [
+    "IN",
+    "MA",
+    "MD",
+    "NY",
+    "PA",
+    "TX"
+   ],
+   "match": true,
+   "found": "2026-12-22T22:58:11+00:00"
+  },
+  "elevance|claimsrepresentativeihealthdentalus|JR212677": {
+   "title": "Claims Representative I (Health & Dental) (US)",
+   "company": "Elevance Health",
+   "place": "NY-LATHAM, 15 PLAZA DR",
+   "posted": "2026-12-14",
+   "link": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/NY-LATHAM-15-PLAZA-DR/Claims-Representative-I--Health---Dental---US-_JR212677",
+   "source": "Elevance Health",
+   "via": "Company careers site",
+   "fortune": true,
+   "req": "JR212677",
+   "closes": "2027-01-14",
+   "pay_low": 19.5,
+   "pay_high": 19.75,
+   "notes": [
+    "You must live within commuting distance of a listed office",
+    "Some in-person training"
+   ],
+   "out": [],
+   "only": [
+    "NY"
+   ],
+   "listed": [
+    "NY"
+   ],
+   "match": true,
+   "found": "2026-12-22T22:58:11+00:00"
+  },
+  "centene|seniortrainerauditorclinical|1678999": {
+   "title": "Senior Trainer-Auditor (Clinical)",
+   "company": "Centene",
+   "place": "Remote-MO",
+   "posted": "2026-12-08",
+   "link": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Senior-Trainer-Auditor--Clinical-_1678999",
+   "source": "Centene",
+   "via": "Company careers site",
+   "fortune": true,
+   "req": "1678999",
+   "closes": "",
+   "pay_low": 33.7,
+   "pay_high": 60.67,
+   "notes": [
+    "Ad mentions a nursing license"
+   ],
+   "out": [],
+   "only": [],
+   "listed": [
+    "MO"
+   ],
+   "match": false,
+   "found": "2026-12-22T22:58:11+00:00"
+  },
+  "humana|claimsresearchresolution|R-438812": {
+   "title": "Claims Research Resolution",
+   "company": "Humana",
+   "place": "Work at Home - Ohio",
+   "posted": "2026-12-14",
+   "link": "https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Work-at-Home---Ohio/Claims-Research-Resolution_R-438812-1",
+   "source": "Humana",
+   "via": "Company careers site",
+   "fortune": true,
+   "req": "R-438812",
+   "closes": "",
+   "pay_low": 28.51,
+   "pay_high": 38.89,
+   "notes": [
+    "Ad mentions 5+ years of related experience",
+    "Ad mentions some phone or customer contact",
+    "Location rule: must reside in the state of Kentucky, Ohio or Indiana"
+   ],
+   "out": [],
+   "only": [
+    "IN",
+    "KY",
+    "OH"
+   ],
+   "listed": [
+    "OH"
+   ],
+   "match": false,
+   "found": "2026-12-22T22:58:11+00:00"
+  },
+  "cencora|fieldreimbursementspecialist|R2619503": {
+   "title": "Field Reimbursement Specialist",
+   "company": "Cencora",
+   "place": "Remote, Ohio; USA > PA > Remote; Pittsburgh, PA",
+   "posted": "2026-12-09",
+   "link": "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Remote-Ohio/Field-Reimbursement-Specialist_R2619503",
+   "source": "Cencora",
+   "via": "Company careers site",
+   "fortune": true,
+   "req": "R2619503",
+   "closes": "",
+   "pay_low": null,
+   "pay_high": null,
+   "notes": [],
+   "out": [],
+   "only": [
+    "OH"
+   ],
+   "listed": [
+    "OH",
+    "PA"
+   ],
+   "match": false,
+   "found": "2026-12-22T22:58:11+00:00"
+  },
+  "cardinal|reimbursementsolutionsanalyst|20192814": {
+   "title": "Reimbursement Solutions Analyst",
+   "company": "Cardinal Health",
+   "place": "US-Nationwide-FIELD",
+   "posted": "2026-12-16",
+   "link": "https://cardinalhealth.wd1.myworkdayjobs.com/EXT/job/US-Nationwide-FIELD/Reimbursement-Solutions-Analyst_20192814-1",
+   "source": "Cardinal Health",
+   "via": "Company careers site",
+   "fortune": true,
+   "req": "20192814",
+   "closes": "",
+   "pay_low": 27.3,
+   "pay_high": 27.3,
+   "notes": [
+    "Ad mentions some phone or customer contact"
+   ],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-22T22:58:11+00:00"
+  },
+  "medlogix|claimsprocessor100remote": {
+   "title": "Claims Processor- 100% Remote",
+   "company": "Medlogix",
+   "place": "Remote: United States",
+   "posted": "2026-12-22",
+   "link": "https://himalayas.app/companies/medlogix/jobs/claims-processor-100-remote?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "pay_low": 24.04,
+   "pay_high": 24.04,
+   "notes": [],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": true,
+   "found": "2026-12-22T22:58:11+00:00"
   }
  }
 }
