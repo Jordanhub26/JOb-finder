@@ -111,7 +111,21 @@ def make_ssl_context():
 SSL_CONTEXT = make_ssl_context()
 
 
-def get_json(url, body=None, tries=3):
+PACE = {"gap": 1.5, "last": 0.0}   # seconds between requests; grows if a site says to slow down
+STARTED = time.time()
+TIME_LIMIT = 48 * 60               # stop before GitHub's one hour limit so the results are saved
+
+
+def take_turn():
+    if time.time() - STARTED > TIME_LIMIT:
+        raise SourceError("the search ran out of time")
+    wait = PACE["last"] + PACE["gap"] - time.time()
+    if wait > 0:
+        time.sleep(wait)
+    PACE["last"] = time.time()
+
+
+def get_json(url, body=None, tries=4):
     headers = {"Accept": "application/json", "User-Agent": "ClaimsJobFinder/1.0 (personal job search)"}
     data = None
     if body is not None:
@@ -120,6 +134,7 @@ def get_json(url, body=None, tries=3):
     problem = "unknown problem"
     for attempt in range(tries):
         wait = 3 * (attempt + 1)
+        take_turn()
         try:
             request = urllib.request.Request(url, data=data, headers=headers)
             with urllib.request.urlopen(request, timeout=30, context=SSL_CONTEXT) as reply:
@@ -127,10 +142,12 @@ def get_json(url, body=None, tries=3):
         except urllib.error.HTTPError as error:
             problem = "the site answered with error %s" % error.code
             if error.code == 429:
+                PACE["gap"] = min(PACE["gap"] * 1.5, 6)
                 try:
-                    wait = min(int(error.headers.get("Retry-After") or 20), 90)
+                    wait = min(max(int(error.headers.get("Retry-After") or 0), 30 * (attempt + 1)), 180)
                 except ValueError:
-                    wait = 20
+                    wait = 30 * (attempt + 1)
+                problem = "the site asked the search to slow down"
             elif error.code < 500:
                 break
         except (urllib.error.URLError, OSError) as error:
@@ -306,18 +323,25 @@ def state_rules(places, text):
     found = re.search(r"\bmust (?:\w+ )?(?:reside|live) (?:in|within)([^.]{0,200})", text, re.I)
     if found and not re.search(r"\b(or|unless|prefer\w*) [^.]*remote", found.group(1), re.I):
         only = states_in(found.group(1))
+    commute = re.search(r"candidates not within a (?:reasonable )?commuting distance", text, re.I)
     for place in places:
         here = set(states_in(place)) | set(re.findall(r"\b(%s)\b" % CODES, place))
         if not here:
             listed = set()  # a nationwide listing
             break
         listed |= here
+    if commute and listed and not only:
+        only = sorted(listed)  # this employer only considers people near the offices it lists
     return sorted(out), only, sorted(listed)
 
 
 def resume_gaps(title, text):
     """Requirements worth checking before applying."""
     gaps = []
+    # Ignore anything that is only "preferred"
+    parts = re.split(r"preferred (?:qualifications|skills|education|experience|requirements)|nice to have", text, 1, re.I)
+    if len(parts[0]) > 400:
+        text = parts[0]
     if re.search(r"\b(registered nurse|RN licen\w+|RN,|LPN|nursing licen\w+|RN\b[^.]{0,20}(license|licensure|required))", text):
         gaps.append("Ad mentions a nursing license")
     if re.search(r"\b%s\b" % CERT, text) or re.search(r"certified (professional )?coder|coding certification", text, re.I):
@@ -332,11 +356,15 @@ def resume_gaps(title, text):
 def strong_match(title, gaps):
     return not gaps and bool(re.search(
         r"\bclaims?\b|adjudicat|appeals?\b|overpayment|\bcob\b|payment integrity|disability", title, re.I)) \
-        and not re.search(r"\b(lead|principal|litigation|programmer|trainer)\b", title, re.I)
+        and not re.search(r"\b(lead|principal|litigation|programmer|trainer|epic|sme|subject matter|business analyst|crm|consultant|technical)\b", title, re.I)
 
 
 def build_notes(text, pay, remote):
     notes = []
+    if re.search(r"candidates not within a (?:reasonable )?commuting distance", text, re.I):
+        notes.append("You must live within commuting distance of a listed office")
+    if re.search(r"in-?\s?person training", text, re.I):
+        notes.append("Some in-person training")
     if remote == "maybe":
         notes.append("Hybrid if you live near an office")
     if pay and pay[0] < MIN_HOURLY_PAY:
@@ -387,13 +415,25 @@ def days_ago(posted_on):
     return None
 
 
+def last_day(end):
+    """Workday takes an ad down just before its end date, so the day before is the last one."""
+    try:
+        return (date.fromisoformat((end or "")[:10]) - timedelta(days=1)).isoformat()
+    except ValueError:
+        return ""
+
+
 def search_company(name, host, site, fortune=True):
     base = "https://%s/wday/cxs/%s/%s" % (host, host.split(".")[0], site)
-    checked = set()
-    for words in COMPANY_SEARCHES + EXTRA:
+    checked, problems, searches = set(), [], COMPANY_SEARCHES + EXTRA
+    for words in searches:
         for offset in range(0, 100, 20):
-            reply = get_json(base + "/jobs", {
-                "appliedFacets": {}, "limit": 20, "offset": offset, "searchText": words})
+            try:
+                reply = get_json(base + "/jobs", {
+                    "appliedFacets": {}, "limit": 20, "offset": offset, "searchText": words})
+            except SourceError as error:
+                problems.append(str(error))
+                break
             postings = reply.get("jobPostings") or []
             for posting in postings:
                 path, title = posting.get("externalPath"), posting.get("title") or ""
@@ -403,11 +443,11 @@ def search_company(name, host, site, fortune=True):
                 age = days_ago(posting.get("postedOn"))
                 if (age is not None and age > DAYS_BACK) or not title_fits(title):
                     continue
-                time.sleep(0.4)
                 try:
                     info = get_json(base + path).get("jobPostingInfo") or {}
-                except SourceError:
-                    continue  # this one ad would not open; carry on with the rest
+                except SourceError as error:
+                    problems.append(str(error))
+                    continue
                 country = (info.get("country") or {}).get("descriptor") or "United States"
                 if "United States" not in country or info.get("canApply") is False:
                     continue
@@ -418,19 +458,24 @@ def search_company(name, host, site, fortune=True):
                 link = info.get("externalUrl") or "https://%s/%s%s" % (host, site, path)
                 job = {"title": title, "company": name, "place": shown, "posted": posted[:10],
                        "link": link, "source": name, "via": "Company careers site", "fortune": fortune,
-                       "req": info.get("jobReqId") or "", "places": places}
+                       "req": info.get("jobReqId") or "", "places": places,
+                       "closes": last_day(info.get("endDate"))}
                 remote = remote_status(" ".join(places), info.get("remoteType"), title, text)
                 job = judge(job, text, find_pay(text), remote)
                 if job:
                     yield job
-            if len(postings) < 20:
+            # Results come best match first, so a page with nothing suitable means the rest will not fit
+            if len(postings) < 20 or not any(title_fits(p.get("title") or "") for p in postings):
                 break
-            time.sleep(0.5)
+        if len(problems) >= 3:
+            break
+    if problems:
+        raise SourceError(problems[-1])
 
 
 def search_molina():
     api = "https://hckd.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/"
-    checked = set()
+    checked, missed = set(), []
     oldest = (date.today() - timedelta(days=DAYS_BACK)).isoformat()
     for words in COMPANY_SEARCHES + EXTRA:
         for offset in range(0, 100, 25):
@@ -447,11 +492,11 @@ def search_molina():
                 checked.add(number)
                 if posted < oldest or not title_fits(title) or posting.get("PrimaryLocationCountry") not in (None, "US"):
                     continue
-                time.sleep(0.4)
                 try:
                     items = get_json(api + "recruitingCEJobRequisitionDetails?expand=all&onlyData=true"
                                      "&finder=ById;Id=%%22%s%%22,siteNumber=CX_1" % number).get("items") or []
-                except SourceError:
+                except SourceError as error:
+                    missed.append(str(error))
                     continue
                 if not items:
                     continue
@@ -476,7 +521,8 @@ def search_molina():
                     yield job
             if len(postings) < 25 or (postings and (postings[-1].get("PostedDate") or "") < oldest):
                 break
-            time.sleep(0.5)
+    if missed:
+        raise SourceError(missed[-1])
 
 
 def search_board():
@@ -516,7 +562,6 @@ def search_board():
                 job = judge(job, text, board_pay(item) or find_pay(text), remote)
                 if job:
                     yield job
-            time.sleep(1.5)
             if not found or newest_on_page < oldest:
                 break
     if problems:
@@ -565,7 +610,9 @@ def main():
     sources = [(c[0], lambda c=c: search_company(*c)) for c in COMPANIES]
     sources += [(c[0], lambda c=c: search_company(*c, fortune=False)) for c in OTHER_COMPANIES]
     sources += [("Molina Healthcare", search_molina), ("Himalayas", search_board)]
-    for name, search in sources:
+    waiting = [(name, search, True) for name, search in sources]
+    while waiting:
+        name, search, again = waiting.pop(0)
         print("Checking %s..." % name, flush=True)
         finished = False
         try:
@@ -581,8 +628,12 @@ def main():
             finished = True
             worked += 1
         except SourceError as error:
-            problems.append({"name": name, "why": str(error)})
-            print("   Skipped: %s" % error, flush=True)
+            if again and "ran out of time" not in str(error):
+                waiting.append((name, search, False))
+                print("   Will try again at the end: %s" % error, flush=True)
+            else:
+                problems.append({"name": name, "why": str(error)})
+                print("   Not fully checked: %s" % error, flush=True)
         except (KeyError, TypeError, AttributeError, ValueError) as error:
             problems.append({"name": name, "why": "its job data has changed"})
             print("   Skipped: this site's data has changed (%r)" % error, flush=True)
