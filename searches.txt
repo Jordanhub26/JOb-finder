@@ -1,0 +1,4 @@
+# Add your own searches here, one per line. They are used the next time the search runs.
+# A job is kept if its title contains every word on the line.
+# This file is public, so do not put anything personal in it.
+prior authorization specialist
