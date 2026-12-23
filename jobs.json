@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-22T22:58:11+00:00",
+ "searched": "2026-12-23T11:02:12+00:00",
  "days": 14,
  "problems": [
   {
@@ -364,29 +364,6 @@
    "match": false,
    "found": "2026-12-22T22:12:39+00:00"
   },
-  "centene|businessanalystivclaimsaccuracypaymentintegrity|1678562": {
-   "title": "Business Analyst IV Claims Accuracy & Payment Integrity",
-   "company": "Centene",
-   "place": "Remote-MO; Remote-FL",
-   "posted": "2026-12-22",
-   "link": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Business-Analyst-IV-Claims-Accuracy---Payment-Integrity_1678562-1",
-   "source": "Centene",
-   "via": "Company careers site",
-   "fortune": true,
-   "req": "1678562",
-   "closes": "2026-12-22",
-   "pay_low": 42.16,
-   "pay_high": 75.87,
-   "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [
-    "FL",
-    "MO"
-   ],
-   "match": false,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
   "centene|codinganalysti|1674816": {
    "title": "Coding Analyst I",
    "company": "Centene",
@@ -520,46 +497,6 @@
    "closes": "2026-12-23",
    "pay_low": 34.18,
    "pay_high": 47.02,
-   "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "cardinal|analystrevenuecyclemanagement|20192262": {
-   "title": "Analyst, Revenue Cycle Management",
-   "company": "Cardinal Health",
-   "place": "US-Nationwide-FIELD",
-   "posted": "2026-12-08",
-   "link": "https://cardinalhealth.wd1.myworkdayjobs.com/EXT/job/US-Nationwide-FIELD/Analyst--Revenue-Cycle-Management_20192262",
-   "source": "Cardinal Health",
-   "via": "Company careers site",
-   "fortune": true,
-   "req": "20192262",
-   "closes": "",
-   "pay_low": 20.02,
-   "pay_high": 25.78,
-   "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "cardinal|analystrevenuecyclemanagement|20192252": {
-   "title": "Analyst, Revenue Cycle Management",
-   "company": "Cardinal Health",
-   "place": "US-Nationwide-FIELD",
-   "posted": "2026-12-08",
-   "link": "https://cardinalhealth.wd1.myworkdayjobs.com/EXT/job/US-Nationwide-FIELD/Analyst--Revenue-Cycle-Management_20192252",
-   "source": "Cardinal Health",
-   "via": "Company careers site",
-   "fortune": true,
-   "req": "20192252",
-   "closes": "",
-   "pay_low": 20.02,
-   "pay_high": 25.78,
    "notes": [],
    "out": [],
    "only": [],
@@ -1085,24 +1022,6 @@
    "match": true,
    "found": "2026-12-22T22:12:39+00:00"
   },
-  "baptist|claimsresolutionspecialistiiphysicanbillingofficefulltimedaysbapti": {
-   "title": "Claims Resolution Specialist II, Physican Billing Office, Full-Time, Days, Bapti",
-   "company": "Baptist Health",
-   "place": "Remote: United States",
-   "posted": "2026-12-10",
-   "link": "https://himalayas.app/companies/baptistjax/jobs/claims-resolution-specialist-ii-physican-billing-office-full-time-days-bapti?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
   "floridablue|claimsexamineri": {
    "title": "Claims Examiner I",
    "company": "GuideWell",
@@ -1254,24 +1173,6 @@
    "fortune": false,
    "pay_low": 24.0,
    "pay_high": 26.0,
-   "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "navitus|analystclaimsoperationsarchimedes": {
-   "title": "Analyst, Claims Operations - Archimedes",
-   "company": "Navitus Health Solutions",
-   "place": "Remote: United States",
-   "posted": "2026-12-08",
-   "link": "https://himalayas.app/companies/navitus-health-solutions/jobs/analyst-claims-operations-archimedes?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": null,
-   "pay_high": null,
    "notes": [],
    "out": [],
    "only": [],
@@ -1717,26 +1618,6 @@
     "WV",
     "WY"
    ],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "piedmont|codingauditor": {
-   "title": "Coding Auditor",
-   "company": "Piedmont Healthcare",
-   "place": "Remote: United States",
-   "posted": "2026-12-08",
-   "link": "https://himalayas.app/companies/piedmont-healthcare/jobs/coding-auditor?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [
-    "Ad mentions a coding certification"
-   ],
-   "out": [],
    "only": [],
    "listed": [],
    "match": false,
@@ -2271,52 +2152,6 @@
    "match": false,
    "found": "2026-12-22T22:12:39+00:00"
   },
-  "cvs|medicalclaimanalyst|R1131961": {
-   "title": "Medical Claim Analyst",
-   "company": "CVS Health / Aetna",
-   "place": "VA - Work from home",
-   "posted": "2026-12-22",
-   "link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/VA---Work-from-home/Medical-Claim-Analyst_R1131961",
-   "source": "CVS Health / Aetna",
-   "via": "Company careers site",
-   "fortune": true,
-   "req": "R1131961",
-   "closes": "2026-12-22",
-   "pay_low": 18.5,
-   "pay_high": 38.82,
-   "notes": [
-    "Ad mentions some phone or customer contact"
-   ],
-   "out": [],
-   "only": [],
-   "listed": [
-    "VA"
-   ],
-   "match": true,
-   "found": "2026-12-22T22:58:11+00:00"
-  },
-  "cvs|medicalclaimanalyst|R1128304": {
-   "title": "Medical Claim Analyst",
-   "company": "CVS Health / Aetna",
-   "place": "ND - Work from home",
-   "posted": "2026-12-22",
-   "link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/ND---Work-from-home/Medical-Claim-Analyst_R1128304",
-   "source": "CVS Health / Aetna",
-   "via": "Company careers site",
-   "fortune": true,
-   "req": "R1128304",
-   "closes": "2026-12-22",
-   "pay_low": 18.5,
-   "pay_high": 35.29,
-   "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [
-    "ND"
-   ],
-   "match": true,
-   "found": "2026-12-22T22:58:11+00:00"
-  },
   "elevance|scaclaimsprocessori|JR206681": {
    "title": "SCA Claims Processor I",
    "company": "Elevance Health",
@@ -2379,30 +2214,6 @@
     "NY"
    ],
    "match": true,
-   "found": "2026-12-22T22:58:11+00:00"
-  },
-  "centene|seniortrainerauditorclinical|1678999": {
-   "title": "Senior Trainer-Auditor (Clinical)",
-   "company": "Centene",
-   "place": "Remote-MO",
-   "posted": "2026-12-08",
-   "link": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Senior-Trainer-Auditor--Clinical-_1678999",
-   "source": "Centene",
-   "via": "Company careers site",
-   "fortune": true,
-   "req": "1678999",
-   "closes": "",
-   "pay_low": 33.7,
-   "pay_high": 60.67,
-   "notes": [
-    "Ad mentions a nursing license"
-   ],
-   "out": [],
-   "only": [],
-   "listed": [
-    "MO"
-   ],
-   "match": false,
    "found": "2026-12-22T22:58:11+00:00"
   },
   "humana|claimsresearchresolution|R-438812": {
@@ -2499,6 +2310,132 @@
    "listed": [],
    "match": true,
    "found": "2026-12-22T22:58:11+00:00"
+  },
+  "elevance|codinganalystsr|JR213860": {
+   "title": "Coding Analyst Sr.",
+   "company": "Elevance Health",
+   "place": "NC-DURHAM, 4900 PROSPECTUS DR; GA-ATLANTA, 740 W PEACHTREE ST NW; TN-NASHVILLE, 22 CENTURY BLVD, STE 310",
+   "posted": "2026-12-23",
+   "link": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/NC-DURHAM-4900-PROSPECTUS-DR/Coding-Analyst-Sr_JR213860",
+   "source": "Elevance Health",
+   "via": "Company careers site",
+   "fortune": true,
+   "req": "JR213860",
+   "closes": "2027-01-01",
+   "pay_low": null,
+   "pay_high": null,
+   "notes": [
+    "Ad mentions a coding certification",
+    "You must live within commuting distance of a listed office",
+    "Some in-person training"
+   ],
+   "out": [],
+   "only": [
+    "GA",
+    "NC",
+    "TN"
+   ],
+   "listed": [
+    "GA",
+    "NC",
+    "TN"
+   ],
+   "match": false,
+   "found": "2026-12-23T11:02:12+00:00"
+  },
+  "hanoverinsurance|claimsmedicalstrategymgrmedicalstrategy": {
+   "title": "Claims - Medical Strategy - Mgr Medical Strategy",
+   "company": "The Hanover Insurance Group",
+   "place": "Remote: United States",
+   "posted": "2026-12-23",
+   "link": "https://himalayas.app/companies/the-hanover-insurance-group/jobs/claims-medical-strategy-mgr-medical-strategy?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "pay_low": 50.48,
+   "pay_high": 60.1,
+   "notes": [],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": true,
+   "found": "2026-12-23T11:02:12+00:00"
+  },
+  "crawford|medicalclaimanalyst": {
+   "title": "Medical Claim Analyst",
+   "company": "Crawford & Company",
+   "place": "Remote: United States",
+   "posted": "2026-12-22",
+   "link": "https://himalayas.app/companies/crawford-company/jobs/medical-claim-analyst-6584766706?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "pay_low": null,
+   "pay_high": null,
+   "notes": [],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": true,
+   "found": "2026-12-23T11:02:12+00:00"
+  },
+  "cardinal|analystrevenuecyclemanagement": {
+   "title": "Analyst, Revenue Cycle Management",
+   "company": "Cardinal Health",
+   "place": "Remote: United States",
+   "posted": "2026-12-11",
+   "link": "https://himalayas.app/companies/cardinal-health/jobs/analyst-revenue-cycle-management?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": true,
+   "pay_low": 20.02,
+   "pay_high": 25.78,
+   "notes": [],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-23T11:02:12+00:00"
+  },
+  "commonspirit|auditorcoderspecialist": {
+   "title": "Auditor Coder Specialist",
+   "company": "CommonSpirit Health",
+   "place": "Remote: United States",
+   "posted": "2026-12-22",
+   "link": "https://himalayas.app/companies/commonspirit-health/jobs/auditor-coder-specialist-6062091344?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "pay_low": null,
+   "pay_high": null,
+   "notes": [
+    "Ad mentions a coding certification"
+   ],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-23T11:02:12+00:00"
+  },
+  "clover|inpatientcoderassociatepaymentintegrity": {
+   "title": "Inpatient Coder Associate, Payment Integrity",
+   "company": "Clover Health",
+   "place": "Remote: United States",
+   "posted": "2026-12-22",
+   "link": "https://himalayas.app/companies/clover-health/jobs/inpatient-coder-associate-payment-integrity?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "pay_low": 30.67,
+   "pay_high": 39.9,
+   "notes": [
+    "Ad mentions a coding certification"
+   ],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-23T11:02:12+00:00"
   }
  }
 }
