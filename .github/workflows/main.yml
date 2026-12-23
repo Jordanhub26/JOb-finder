@@ -2,8 +2,13 @@ name: Find jobs
 
 on:
   schedule:
-    - cron: "23 10 * * *"
+    - cron: "47 9 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - index.html
+      - .github/workflows/main.yml
 
 permissions:
   contents: write
@@ -22,11 +27,15 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: main
 
       - name: Search for jobs
+        if: github.event_name != 'push'
         run: python3 find_jobs.py
 
       - name: Save the results
+        if: github.event_name != 'push'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
