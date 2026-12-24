@@ -1,10 +1,10 @@
 {
- "searched": "2026-12-23T11:02:12+00:00",
+ "searched": "2026-12-24T10:34:04+00:00",
  "days": 14,
  "problems": [
   {
    "name": "McKesson",
-   "why": "the search ran out of time"
+   "why": "the site asked the search to slow down"
   }
  ],
  "extra": [
@@ -364,30 +364,6 @@
    "match": false,
    "found": "2026-12-22T22:12:39+00:00"
   },
-  "centene|codinganalysti|1674816": {
-   "title": "Coding Analyst I",
-   "company": "Centene",
-   "place": "Remote-TX",
-   "posted": "2026-12-22",
-   "link": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-TX/Coding-Analyst-I_1674816-1",
-   "source": "Centene",
-   "via": "Company careers site",
-   "fortune": true,
-   "req": "1674816",
-   "closes": "",
-   "pay_low": 23.22,
-   "pay_high": 39.61,
-   "notes": [
-    "Ad mentions a coding certification"
-   ],
-   "out": [],
-   "only": [],
-   "listed": [
-    "TX"
-   ],
-   "match": false,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
   "centene|siuinvestigator|1680643": {
    "title": "SIU Investigator",
    "company": "Centene",
@@ -482,49 +458,6 @@
     "SC"
    ],
    "match": false,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "humana|clinicalqualityauditor|R-438228": {
-   "title": "Clinical Quality Auditor",
-   "company": "Humana",
-   "place": "Remote Nationwide",
-   "posted": "2026-12-21",
-   "link": "https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Remote-Nationwide/Clinical-Quality-Auditor_R-438228",
-   "source": "Humana",
-   "via": "Company careers site",
-   "fortune": true,
-   "req": "R-438228",
-   "closes": "2026-12-23",
-   "pay_low": 34.18,
-   "pay_high": 47.02,
-   "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "molina|specialistappealsgrievancesremote|2040867": {
-   "title": "Specialist, Appeals & Grievances - Remote",
-   "company": "Molina Healthcare",
-   "place": "United States",
-   "posted": "2026-12-17",
-   "link": "https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040867",
-   "source": "Molina Healthcare",
-   "via": "Company careers site",
-   "fortune": true,
-   "req": "2040867",
-   "closes": "2026-12-23",
-   "pay_low": 14.76,
-   "pay_high": 31.97,
-   "notes": [
-    "Pay range starts below $17/hr",
-    "Ad mentions some phone or customer contact"
-   ],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
    "found": "2026-12-22T22:12:39+00:00"
   },
   "molina|senioranalystreimbursementmissouri|2040778": {
@@ -1022,42 +955,6 @@
    "match": true,
    "found": "2026-12-22T22:12:39+00:00"
   },
-  "floridablue|claimsexamineri": {
-   "title": "Claims Examiner I",
-   "company": "GuideWell",
-   "place": "Remote: United States",
-   "posted": "2026-12-09",
-   "link": "https://himalayas.app/companies/guidewell/jobs/claims-examiner-i-7815894716?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": true,
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "auxiant|medicalmanagementexaminer": {
-   "title": "Medical Management Examiner",
-   "company": "Auxiant",
-   "place": "Remote: United States",
-   "posted": "2026-12-09",
-   "link": "https://himalayas.app/companies/auxiant/jobs/medical-management-examiner?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
   "prudentialfinancial|longtermdisabilityclaimsexaminer": {
    "title": "Long-Term Disability Claims Examiner",
    "company": "Prudential Financial",
@@ -1101,27 +998,6 @@
    "only": [],
    "listed": [],
    "match": true,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "broadwayventures|medicalclaimsreviewer6monthcontract": {
-   "title": "Medical Claims Reviewer, 6 Month Contract",
-   "company": "Broadway Ventures",
-   "place": "Remote: United States",
-   "posted": "2026-12-12",
-   "link": "https://himalayas.app/companies/broadway-ventures/jobs/medical-claims-reviewer-6-month-contract?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": 31.25,
-   "pay_high": 31.25,
-   "notes": [
-    "Ad mentions a nursing license",
-    "Ad mentions some phone or customer contact"
-   ],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
    "found": "2026-12-22T22:12:39+00:00"
   },
   "aurora|epicapplicationanalysthospitalbillingclaims": {
@@ -1287,27 +1163,6 @@
    "only": [],
    "listed": [],
    "match": true,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "communitycarecenters|seniorcompliancecodingauditor": {
-   "title": "Senior Compliance Coding Auditor",
-   "company": "CommUnityCare Health Centers",
-   "place": "Remote: United States",
-   "posted": "2026-12-09",
-   "link": "https://himalayas.app/companies/communitycare-health-centers/jobs/senior-compliance-coding-auditor?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [
-    "Ad mentions a coding certification",
-    "Ad mentions 5+ years of related experience"
-   ],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
    "found": "2026-12-22T22:12:39+00:00"
   },
   "conceptplus|performancequalityauditortcrs": {
@@ -1592,37 +1447,6 @@
    "match": false,
    "found": "2026-12-22T22:12:39+00:00"
   },
-  "oscar|associateriskadjustmentauditor": {
-   "title": "Associate, Risk Adjustment Auditor",
-   "company": "Oscar",
-   "place": "Remote: United States",
-   "posted": "2026-12-09",
-   "link": "https://himalayas.app/companies/oscar/jobs/associate-risk-adjustment-auditor?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": 39.77,
-   "pay_high": 57.99,
-   "notes": [
-    "Ad mentions a coding certification",
-    "Not open in Alaska; Delaware; Hawaii; Louisiana; Montana; North Dakota; Oklahoma; West Virginia; Wyoming; and U"
-   ],
-   "out": [
-    "AK",
-    "DE",
-    "HI",
-    "LA",
-    "MT",
-    "ND",
-    "OK",
-    "WV",
-    "WY"
-   ],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
   "maryfreebedrehabilitationhospital|providerdocumentationbillingauditorlimitedduration3months": {
    "title": "Provider Documentation & Billing Auditor - Limited Duration (3 Months)",
    "company": "Mary Free Bed Rehabilitation Hospital",
@@ -1800,42 +1624,6 @@
    "match": false,
    "found": "2026-12-22T22:12:39+00:00"
   },
-  "foxpointrecruitment|seniorclinicalcodingauditortrainerremote": {
-   "title": "Senior Clinical Coding Auditor & Trainer-Remote",
-   "company": "Fox Point Recruitment LLC",
-   "place": "Remote: United States",
-   "posted": "2026-12-09",
-   "link": "https://himalayas.app/companies/fox-point-recruitment-llc/jobs/senior-clinical-coding-auditor-trainer-remote?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": 33.03,
-   "pay_high": 59.47,
-   "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "exl|outpatientauditoriii": {
-   "title": "Outpatient Auditor III",
-   "company": "EXL",
-   "place": "Remote: United States",
-   "posted": "2026-12-20",
-   "link": "https://himalayas.app/companies/exl-com/jobs/outpatient-auditor-iii?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": 33.65,
-   "pay_high": 43.27,
-   "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
   "exl|diagnosisrelatedgroupdrginpatientrehabilitationfacilityirfauditor": {
    "title": "Diagnosis Related Group (DRG) / Inpatient Rehabilitation Facility (IRF) Auditor ",
    "company": "EXL",
@@ -1998,62 +1786,6 @@
    "pay_low": 21.0,
    "pay_high": 26.0,
    "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "abbott|revenuecyclespecialistiii": {
-   "title": "Revenue Cycle Specialist III",
-   "company": "Abbott",
-   "place": "Remote: United States",
-   "posted": "2026-12-09",
-   "link": "https://himalayas.app/companies/abbott/jobs/revenue-cycle-specialist-iii?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": true,
-   "pay_low": 20.5,
-   "pay_high": 41.0,
-   "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "infinx|arfollowupspecialistmedicaremeditech": {
-   "title": "AR Follow-Up Specialist | Medicare & Meditech",
-   "company": "Infinx",
-   "place": "Remote: United States",
-   "posted": "2026-12-09",
-   "link": "https://himalayas.app/companies/infinx/jobs/ar-follow-up-specialist-medicare-meditech?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": 20.0,
-   "pay_high": 27.0,
-   "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "included|claimssupportadvocatetemp": {
-   "title": "Claims Support Advocate (Temp)",
-   "company": "Included Health",
-   "place": "Remote: United States",
-   "posted": "2026-12-09",
-   "link": "https://himalayas.app/companies/included-health/jobs/claims-support-advocate-temp-3938246251?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": 22.08,
-   "pay_high": 22.08,
-   "notes": [
-    "Ad mentions a coding certification"
-   ],
    "out": [],
    "only": [],
    "listed": [],
@@ -2246,31 +1978,6 @@
    "match": false,
    "found": "2026-12-22T22:58:11+00:00"
   },
-  "cencora|fieldreimbursementspecialist|R2619503": {
-   "title": "Field Reimbursement Specialist",
-   "company": "Cencora",
-   "place": "Remote, Ohio; USA > PA > Remote; Pittsburgh, PA",
-   "posted": "2026-12-09",
-   "link": "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Remote-Ohio/Field-Reimbursement-Specialist_R2619503",
-   "source": "Cencora",
-   "via": "Company careers site",
-   "fortune": true,
-   "req": "R2619503",
-   "closes": "",
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [],
-   "out": [],
-   "only": [
-    "OH"
-   ],
-   "listed": [
-    "OH",
-    "PA"
-   ],
-   "match": false,
-   "found": "2026-12-22T22:58:11+00:00"
-  },
   "cardinal|reimbursementsolutionsanalyst|20192814": {
    "title": "Reimbursement Solutions Analyst",
    "company": "Cardinal Health",
@@ -2436,6 +2143,206 @@
    "listed": [],
    "match": false,
    "found": "2026-12-23T11:02:12+00:00"
+  },
+  "cvs|representativeiclaimsprocessing|R1127374": {
+   "title": "Representative I, Claims Processing",
+   "company": "CVS Health / Aetna",
+   "place": "AZ - Phoenix",
+   "posted": "2026-12-23",
+   "link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/AZ---Phoenix/Representative-I--Claims-Processing_R1127374-1",
+   "source": "CVS Health / Aetna",
+   "via": "Company careers site",
+   "fortune": true,
+   "req": "R1127374",
+   "closes": "2027-01-07",
+   "pay_low": 17.0,
+   "pay_high": 28.46,
+   "notes": [
+    "Hybrid if you live near an office",
+    "Ad mentions some phone or customer contact",
+    "Location rule: must reside in the Phoenix, Arizona area"
+   ],
+   "out": [],
+   "only": [
+    "AZ"
+   ],
+   "listed": [
+    "AZ"
+   ],
+   "match": true,
+   "found": "2026-12-24T10:34:04+00:00"
+  },
+  "cvs|codingdataqualityauditoranalyst|R1137868": {
+   "title": "Coding Data Quality Auditor, Analyst",
+   "company": "CVS Health / Aetna",
+   "place": "KS - Work from home; Work At Home-Georgia; Work At Home-Illinois; Work At Home-Florida and 3 more",
+   "posted": "2026-12-23",
+   "link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/KS---Work-from-home/Coding-Data-Quality-Auditor--Analyst_R1137868-1",
+   "source": "CVS Health / Aetna",
+   "via": "Company careers site",
+   "fortune": true,
+   "req": "R1137868",
+   "closes": "2026-12-29",
+   "pay_low": 21.1,
+   "pay_high": 44.99,
+   "notes": [
+    "Ad mentions a coding certification",
+    "Ad mentions 5+ years of related experience"
+   ],
+   "out": [],
+   "only": [],
+   "listed": [
+    "AL",
+    "FL",
+    "GA",
+    "IL",
+    "IN",
+    "KS",
+    "PA"
+   ],
+   "match": false,
+   "found": "2026-12-24T10:34:04+00:00"
+  },
+  "cigna|denialsmanagementanalystremote|26015211": {
+   "title": "Denials Management Analyst - Remote",
+   "company": "The Cigna Group",
+   "place": "United States Work at Home",
+   "posted": "2026-12-23",
+   "link": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/United-States-Work-at-Home/Denials-Management-Analyst---Remote_26015211-1",
+   "source": "The Cigna Group",
+   "via": "Company careers site",
+   "fortune": true,
+   "req": "26015211",
+   "closes": "",
+   "pay_low": null,
+   "pay_high": null,
+   "notes": [
+    "Ad mentions a coding certification"
+   ],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-24T10:34:04+00:00"
+  },
+  "centene|businessanalystivclaimsaccuracypaymentintegrity|1678562": {
+   "title": "Business Analyst IV Claims Accuracy & Payment Integrity",
+   "company": "Centene",
+   "place": "Remote-MO; Remote-FL",
+   "posted": "2026-12-23",
+   "link": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Business-Analyst-IV-Claims-Accuracy---Payment-Integrity_1678562-1",
+   "source": "Centene",
+   "via": "Company careers site",
+   "fortune": true,
+   "req": "1678562",
+   "closes": "2026-12-25",
+   "pay_low": 42.16,
+   "pay_high": 75.87,
+   "notes": [],
+   "out": [],
+   "only": [],
+   "listed": [
+    "FL",
+    "MO"
+   ],
+   "match": false,
+   "found": "2026-12-24T10:34:04+00:00"
+  },
+  "humana|clinicalqualityauditor": {
+   "title": "Clinical Quality Auditor",
+   "company": "Humana",
+   "place": "Remote: United States",
+   "posted": "2026-12-23",
+   "link": "https://himalayas.app/companies/humana/jobs/clinical-quality-auditor?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": true,
+   "pay_low": 34.18,
+   "pay_high": 47.02,
+   "notes": [],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-24T10:34:04+00:00"
+  },
+  "solutionhealth|epicapplicationsanalyst14hospitalbillingadminandhospitalbillingcla": {
+   "title": "EPIC Applications Analyst (1-4): Hospital Billing Admin and Hospital Billing Cla",
+   "company": "SolutionHealth",
+   "place": "Remote: United States",
+   "posted": "2026-12-14",
+   "link": "https://himalayas.app/companies/solutionhealth/jobs/epic-applications-analyst-1-4-hospital-billing-admin-and-hospital-billing-cla?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "pay_low": null,
+   "pay_high": null,
+   "notes": [],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-24T10:34:04+00:00"
+  },
+  "commence|outpatientsurgicalauditorfullorparttime": {
+   "title": "Outpatient Surgical Auditor (full or part-time)",
+   "company": "Commence, LLC",
+   "place": "Remote: United States",
+   "posted": "2026-12-24",
+   "link": "https://himalayas.app/companies/commence-llc/jobs/outpatient-surgical-auditor-full-or-part-time?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "pay_low": null,
+   "pay_high": null,
+   "notes": [
+    "Ad mentions a nursing license",
+    "Ad mentions a coding certification",
+    "Ad mentions 5+ years of related experience"
+   ],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-24T10:34:04+00:00"
+  },
+  "hccscodingconsultingservices|ipauditorfulltimeandparttime": {
+   "title": "IP Auditor (Full-time and Part-time)",
+   "company": "HCCS (Healthcare Coding & Consulting Services)",
+   "place": "Remote: United States",
+   "posted": "2026-12-23",
+   "link": "https://himalayas.app/companies/hccs-healthcare-coding-consulting-services/jobs/ip-auditor-full-time-and-part-time?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "pay_low": null,
+   "pay_high": null,
+   "notes": [
+    "Ad mentions a coding certification"
+   ],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-24T10:34:04+00:00"
+  },
+  "gentiva|revenuecycleauthorizationspecialist": {
+   "title": "Revenue Cycle Authorization Specialist",
+   "company": "Gentiva",
+   "place": "Remote: United States",
+   "posted": "2026-12-11",
+   "link": "https://himalayas.app/companies/gentiva/jobs/revenue-cycle-authorization-specialist?utm_source=api",
+   "source": "Himalayas",
+   "via": "Himalayas",
+   "fortune": false,
+   "pay_low": null,
+   "pay_high": null,
+   "notes": [],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": false,
+   "found": "2026-12-24T10:34:04+00:00"
   }
  }
 }
