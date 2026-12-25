@@ -1,10 +1,62 @@
 {
- "searched": "2026-12-24T10:34:04+00:00",
+ "searched": "2026-12-25T10:26:31+00:00",
  "days": 14,
  "problems": [
   {
+   "name": "Centene",
+   "why": "the search ran out of time"
+  },
+  {
+   "name": "Humana",
+   "why": "the search ran out of time"
+  },
+  {
    "name": "McKesson",
-   "why": "the site asked the search to slow down"
+   "why": "the search ran out of time"
+  },
+  {
+   "name": "Cencora",
+   "why": "the search ran out of time"
+  },
+  {
+   "name": "Cardinal Health",
+   "why": "the search ran out of time"
+  },
+  {
+   "name": "Labcorp",
+   "why": "the search ran out of time"
+  },
+  {
+   "name": "Abbott",
+   "why": "the search ran out of time"
+  },
+  {
+   "name": "Devoted Health",
+   "why": "the search ran out of time"
+  },
+  {
+   "name": "Zenith American Solutions",
+   "why": "the search ran out of time"
+  },
+  {
+   "name": "Molina Healthcare",
+   "why": "the search ran out of time"
+  },
+  {
+   "name": "Himalayas",
+   "why": "13 of 13 searches failed (the search ran out of time)"
+  },
+  {
+   "name": "CVS Health / Aetna",
+   "why": "the search ran out of time"
+  },
+  {
+   "name": "The Cigna Group",
+   "why": "the search ran out of time"
+  },
+  {
+   "name": "Elevance Health",
+   "why": "the search ran out of time"
   }
  ],
  "extra": [
@@ -919,42 +971,6 @@
    "match": false,
    "found": "2026-12-22T22:12:39+00:00"
   },
-  "infinx|ardenialsresolutionspecialist": {
-   "title": "AR Denials Resolution Specialist",
-   "company": "Infinx",
-   "place": "Remote: United States",
-   "posted": "2026-12-10",
-   "link": "https://himalayas.app/companies/infinx/jobs/ar-denials-resolution-specialist?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": 25.0,
-   "pay_high": 32.0,
-   "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "truevet|claimsseniorrepresentative": {
-   "title": "Claims Senior Representative",
-   "company": "True Vet Solutions",
-   "place": "Remote: United States",
-   "posted": "2026-12-10",
-   "link": "https://himalayas.app/companies/true-vet-solutions/jobs/claims-senior-representative?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": 25.0,
-   "pay_high": 30.0,
-   "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": true,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
   "prudentialfinancial|longtermdisabilityclaimsexaminer": {
    "title": "Long-Term Disability Claims Examiner",
    "company": "Prudential Financial",
@@ -1426,27 +1442,6 @@
    "match": false,
    "found": "2026-12-22T22:12:39+00:00"
   },
-  "e4|inpatientauditorfulltime2000signonbonus": {
-   "title": "Inpatient Auditor - Full Time - $2000 Sign on Bonus",
-   "company": "e4.health",
-   "place": "Remote: United States",
-   "posted": "2026-12-10",
-   "link": "https://himalayas.app/companies/e4-health/jobs/inpatient-auditor-full-time-2000-sign-on-bonus?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [
-    "Ad mentions a coding certification",
-    "Ad mentions 5+ years of related experience"
-   ],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
   "maryfreebedrehabilitationhospital|providerdocumentationbillingauditorlimitedduration3months": {
    "title": "Provider Documentation & Billing Auditor - Limited Duration (3 Months)",
    "company": "Mary Free Bed Rehabilitation Hospital",
@@ -1548,24 +1543,6 @@
    "match": false,
    "found": "2026-12-22T22:12:39+00:00"
   },
-  "franciscanmissionariesofourladysystem|codebasedreimbursementauditor": {
-   "title": "Code Based Reimbursement Auditor",
-   "company": "Franciscan Missionaries of Our Lady Health System",
-   "place": "Remote: United States",
-   "posted": "2026-12-10",
-   "link": "https://himalayas.app/companies/franciscan-missionaries-of-our-lady-health-system/jobs/code-based-reimbursement-auditor?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
   "tenet|corporatechargecaptureauditoroutpatientivr": {
    "title": "Corporate Charge Capture Auditor, Outpatient IVR",
    "company": "Tenet Healthcare",
@@ -1590,26 +1567,6 @@
    "place": "Remote: United States",
    "posted": "2026-12-19",
    "link": "https://himalayas.app/companies/emory-healthcare/jobs/remote-outpatient-coding-auditor?utm_source=api",
-   "source": "Himalayas",
-   "via": "Himalayas",
-   "fortune": false,
-   "pay_low": null,
-   "pay_high": null,
-   "notes": [
-    "Ad mentions a coding certification"
-   ],
-   "out": [],
-   "only": [],
-   "listed": [],
-   "match": false,
-   "found": "2026-12-22T22:12:39+00:00"
-  },
-  "wvumedicine|professionalcodingauditoreducator": {
-   "title": "Professional Coding Auditor-Educator",
-   "company": "WVU Medicine",
-   "place": "Remote: United States",
-   "posted": "2026-12-10",
-   "link": "https://himalayas.app/companies/wvu-medicine/jobs/professional-coding-auditor-educator?utm_source=api",
    "source": "Himalayas",
    "via": "Himalayas",
    "fortune": false,
@@ -2343,6 +2300,29 @@
    "listed": [],
    "match": false,
    "found": "2026-12-24T10:34:04+00:00"
+  },
+  "cvs|seniorclaimbenefitadjustermeritainhealth|R1083766": {
+   "title": "Senior Claim Benefit Adjuster- Meritain Health",
+   "company": "CVS Health / Aetna",
+   "place": "MN - Work from home; Work At Home-Arkansas; Work At Home-Idaho; Work At Home-Texas and 46 more",
+   "posted": "2026-12-24",
+   "link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MN---Work-from-home/Senior-Claim-Benefit-Adjuster--Meritain-Health_R1083766",
+   "source": "CVS Health / Aetna",
+   "via": "Company careers site",
+   "fortune": true,
+   "req": "R1083766",
+   "closes": "2026-12-28",
+   "pay_low": 18.5,
+   "pay_high": 42.35,
+   "notes": [
+    "Hybrid if you live near an office",
+    "Ad mentions some phone or customer contact"
+   ],
+   "out": [],
+   "only": [],
+   "listed": [],
+   "match": true,
+   "found": "2026-12-25T10:26:31+00:00"
   }
  }
 }
